@@ -54,6 +54,21 @@
     "message": "オプションを保存"
   },
   "option_message_save": {
-    "message": "保存しました。<br />オプションを反映させるためにはGmailをリロードしてださい。"
+    "message": "保存しました。\nオプションを反映させるためにはGmailをリロードしてください。"
+  },
+  "warn_hook_failed": {
+    "message": "送信ボタンを検出できませんでした。送信前の確認が表示されない可能性があります。"
+  },
+  "warn_changed": {
+    "message": "確認後に送信内容が変更されました。もう一度確認してください。"
+  },
+  "option_title_domain": {
+    "message": "自ドメイン"
+  },
+  "option_desc_domain": {
+    "message": "複数ある場合はカンマで区切ります。未設定の場合は差出人またはログイン中のアドレスから判定します。"
+  },
+  "option_message_invalid_domain": {
+    "message": "ドメインの形式が正しくありません: $1"
   }
 }

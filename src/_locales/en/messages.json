@@ -54,6 +54,21 @@
     "message": "Save Options"
   },
   "option_message_save": {
-    "message": "Saved.<br />Please reload Gmail to reflect the options."
+    "message": "Saved.\nPlease reload Gmail to reflect the options."
+  },
+  "warn_hook_failed": {
+    "message": "The send button could not be detected. The confirmation before sending may not be displayed."
+  },
+  "warn_changed": {
+    "message": "The message was changed after confirmation. Please confirm again."
+  },
+  "option_title_domain": {
+    "message": "Own domains"
+  },
+  "option_desc_domain": {
+    "message": "Separate multiple domains with commas. If empty, the domain is determined from the sender or the signed-in address."
+  },
+  "option_message_invalid_domain": {
+    "message": "Invalid domain: $1"
   }
 }
